@@ -1,0 +1,29 @@
+[
+  {
+    "update_type": "bot_started",
+    "timestamp": 1700000100000,
+    "chat_id": 5001,
+    "payload": "visit_abc-123",
+    "user": { "user_id": 1001, "name": "Alexey Demo", "username": "alex_demo" }
+  },
+  {
+    "update_type": "message_created",
+    "timestamp": 1700000105000,
+    "chat_id": 5001,
+    "message": {
+      "recipient": { "chat_id": 5001 },
+      "sender": { "user_id": 1001, "name": "Alexey Demo", "username": "alex_demo" },
+      "body": { "mid": "mid-101", "text": "Здравствуйте, интересует расчёт." }
+    }
+  },
+  {
+    "update_type": "message_created",
+    "timestamp": 1700000110000,
+    "chat_id": 5001,
+    "message": {
+      "recipient": { "chat_id": 5001 },
+      "sender": { "user_id": 1001, "name": "Alexey Demo", "username": "alex_demo" },
+      "body": { "mid": "mid-102", "text": "Можно созвониться завтра?" }
+    }
+  }
+]

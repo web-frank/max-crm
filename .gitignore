@@ -1,0 +1,13 @@
+node_modules
+dist
+coverage
+.DS_Store
+.env
+data/
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
+!test/fixtures/*.json
+GITHUB.md
+REPORT.md
